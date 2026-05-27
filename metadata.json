@@ -1,0 +1,6 @@
+{
+  "name": "GRD Estates",
+  "description": "Professional real estate agency website with a dark theme and red gradients.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
